@@ -860,18 +860,16 @@ void PartiallyStirredReactor::subStepMix(double dt) {
             break;
         }
         case MixingModel::EMST: {
-            throw Cantera::NotImplementedError("PartiallyStirredReactor::subStepMix",
-                                               "EMST not implemented.");
+             // throw Cantera::NotImplementedError("PartiallyStirredReactor::subStepMix EMST not implemented.");
             break;
         }
         case MixingModel::KER_M: {
-            throw Cantera::NotImplementedError("PartiallyStirredReactor::subStepMix",
-                                               "KER_M not implemented.");
+            // throw Cantera::NotImplementedError("PartiallyStirredReactor::subStepMix KER_M not implemented.");
             break;
         }
         default: {
-            throw Cantera::CanteraError("PartiallyStirredReactor::subStepMix",
-                                        "Invalid mixing model.");
+            throw Cantera::NotImplementedError("PartiallyStirredReactor::subStepMix Invalid mixing model.");
+	        break;
         }
     }
 }
@@ -942,8 +940,7 @@ void PartiallyStirredReactor::calcConvergence() {
             break;
         }
         case ConvergenceMetric::HIST: {
-            throw Cantera::NotImplementedError("PartiallyStirredReactor::calcConvergence",
-                                               "MEAN_VAR not implemented.");
+            throw Cantera::NotImplementedError("PartiallyStirredReactor::calcConvergence MEAN_VAR not implemented.");
             break;
         }
         default: {
